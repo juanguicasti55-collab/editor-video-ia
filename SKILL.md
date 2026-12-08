@@ -46,7 +46,8 @@ No preguntar lo que la persona ya dijo. Preguntas:
    SIEMPRE detrás), palabra suelta al costado, título con nota a mano, nota a mano y serif con destellos. Piezas en
    `references/fx-principales.tsx`. **El resto del menú SIEMPRE se pregunta:** Mostrar el menú con código de
    `references/menu-efectos.md`: ganchos (H), subtítulos (C), detrás de la persona (D), cámara (T), tarjetas (A),
-   cierres (K) y look (G). La persona puede pedir por código («H6 C9 D1 T4 K2»). Con la herramienta de preguntas: una
+   cierres (K) y look (G). Si la persona describe una sensación («futurista», «tipo cómic», «true crime»), ofrecer un
+   tema completo (M1–M7) con su subtítulo de tema (S1–S18): `references/temas.md`. La persona puede pedir por código («H6 C9 D1 T4 K2»). Con la herramienta de preguntas: una
    pregunta de selección múltiple por grupo. **Si no elige o dice «elige tú», elegir 5–6 y decir cuáles: nunca entregar
    un video sin efectos del menú.** Antes de construir, mostrar la ficha de estilo (códigos + por qué, máximo 6 líneas). Aunque haya un estilo guardado en `references/estilos/`, no se aplica
    solo: se ofrece como una opción más y se usa solo si la persona lo pide.

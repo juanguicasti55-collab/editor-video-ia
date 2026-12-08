@@ -31,6 +31,7 @@ Si la skill está en otra carpeta, agrega la ruta al final: `… | bash -s -- "/
     −14 LUFS, negros o congelados, el texto aprobado sin palabras de más ni de menos, nada sobre la boca y zona segura de Reels.
   - `acelerar.py`: acelera la toma ×1,05–1,15 sin cambiar el tono de la voz.
 - `references/menu-efectos.md` y `references/fx-efectos.tsx`: el **menú de efectos** que la skill te pregunta en cada video (no aplica ninguno por defecto) y sus piezas listas: texto detrás de la cabeza, portada de revista, notas en la pared, pared de miniaturas, fondo que cambia, zoom que atraviesa, marco de reel, checklist, testimonio en chat, órbita, palabra que se enfoca y el look documental cálido (`fx-documental.tsx`). `scripts/mascaras.py` recorta a la persona para lo que va detrás.
+- `references/temas.md` y `references/fx-temas.tsx`: **7 temas completos** (futurista, vidrio, grunge, pizarra, cómic, terror, líneas de luz) con 18 estilos de subtítulos, texturas y marco HUD. Adaptados de ContentSkills de Blotato (MIT, ver `THIRD_PARTY_NOTICES.md`).
 - `references/mg.tsx`: kit de motion graphics sobre cámara (texto bajo el mentón, cifras, listas, flujos, botón de cierre). `references/fx-apoyo-visual.tsx` y `apoyo-visual.md`: mostrar lo que se dice (capturas reales, cortes a toma de apoyo, interfaces).
 - `references/revisor-qa.md`: el revisor de calidad, un agente aparte que mira el video antes de entregarlo.
 - `references/estilos/_plantilla/`: plantilla de estilo con historial de correcciones (lo que pides se queda para el próximo video).
