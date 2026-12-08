@@ -23,7 +23,7 @@ Cada pieza tiene un **código** para pedirla corto: «edita mi video con H6 C9 D
   confundir videos viejos.
 
 Piezas (se copian al proyecto): `fx-principales.tsx` → `src/principales.tsx` (P1–P6) · `fx-efectos.tsx` → `src/fx.tsx` · `fx-estilos.tsx` → `src/estilos.tsx` · `mg.tsx` →
-`src/mg.tsx` · `fx-documental.tsx` → `src/doc.tsx` · `fx-apoyo-visual.tsx` → `src/apoyo.tsx` · `fx-editorial.tsx` → `src/editorial.tsx` (C10, H7, A12–A15, D8, D10). · `fx-graficos.tsx` → `src/graficos.tsx` (H8–H9, C11–C12, D11–D13, T10, A16–A23, K5–K6, I1–I4).
+`src/mg.tsx` · `fx-documental.tsx` → `src/doc.tsx` · `fx-apoyo-visual.tsx` → `src/apoyo.tsx` · `fx-editorial.tsx` → `src/editorial.tsx` (C10, H7, A12–A15, D8, D10). · `fx-graficos.tsx` → `src/graficos.tsx` (H8–H9, C11–C12, D11–D13, T10, A16–A23, K5–K6, I1–I4). · `fx-temas.tsx` → `src/temas.tsx` (S1–S18, texturas y marco HUD de los temas M1–M7).
 Lo que va **detrás** de la persona necesita su recorte: `scripts/mascaras.py <reel> --tramos "a-b,…" --con-pelo` escribe
 `public/fg/00000.webp…` y `src/mascaras.ts` (con `TOPS`, la coronilla por cuadro). Los tramos deben cubrir todo lo que
 Cam2 muestra recortado (`on` y `shrink` hasta el final) y cada corrida borra la anterior: pasar todos.
@@ -195,6 +195,42 @@ y≈210, la barra de Instagram); P3 y P5 desde el mentón para abajo (`caras.py`
 
 Siempre disponibles sin preguntar (son la base): los textos principales (P1–P6), subtítulos, saltos de encuadre (T7), el texto grande debajo del mentón
 (`Kin` de mg.tsx, ubicado con `caras.py`) y el gancho textual de los reels (H1 o el que se elija).
+
+## M · Temas completos (un look entero de una vez)
+Para cuando la persona dice una sensación («futurista», «tipo cómic», «true crime») en vez de códigos. Cada tema = un
+subtítulo S + una textura + 3–4 códigos de este menú. Detalle, letras de cada tema y reglas en `references/temas.md`.
+Colores: los de la marca, salvo que la persona pida los del tema (`paleta="tema"`).
+| Código | Tema | Subtítulo | Textura | Combina con |
+|---|---|---|---|---|
+| M1 | Futurista | S1–S3 | líneas + marco HUD | T5 · A18 · A12 · K5 |
+| M2 | Vidrio | S4–S6 | — | A1 · D12 · A5 · T7 |
+| M3 | Grunge | S7–S10 | fotocopia | D3 · A10 · T10 · H3 |
+| M4 | Pizarra | S11 | polvo de tiza | P4 · A9 · I1 · P3 |
+| M5 | Cómic | S12–S14 | trama de puntos | T8 · A11 · H9 |
+| M6 | Terror / true crime | S15–S16 | película | G3 · D7 · T9 · I3 |
+| M7 | Líneas de luz | S17–S18 | — | D13 · A18 · G3 · I2 |
+
+## S · Subtítulos de tema (uno solo por video: o un S o un C)
+| Código | Subtítulo | Qué se ve | Pieza |
+|---|---|---|---|
+| S1 | HUD | La palabra dicha en un bloque del acento con esquinas cortadas y brillo | `SubsTema estilo="s1"` |
+| S2 | Palabra que se enciende | Cada palabra se ilumina con brillo al decirla y queda tenue | `SubsTema estilo="s2"` |
+| S3 | Terminal | La frase se escribe con la voz detrás de «>» con cursor | `SubsTema estilo="s3"` |
+| S4 | Pastilla de vidrio | Pastilla de vidrio ahumado; la dicha en una pastilla del acento | `SubsTema estilo="s4"` |
+| S5 | Letras desde el desenfoque | Una palabra a la vez, sus letras salen del desenfoque | `SubsTema estilo="s5"` |
+| S6 | Barra de tinta | Mayúsculas sobre barra oscura; la dicha subrayada. Para fondos claros | `SubsTema estilo="s6"` |
+| S7 | Papel rasgado | La dicha en un trozo de papel roto y torcido | `SubsTema estilo="s7"` |
+| S8 | Resaltador | Un trazo de marcador se arrastra detrás de cada palabra | `SubsTema estilo="s8"` |
+| S9 | Sello | Una palabra a la vez que cae grande y torcida y se asienta | `SubsTema estilo="s9"` |
+| S10 | Recortes | Cada palabra en su papelito distinto, como nota de rescate | `SubsTema estilo="s10"` |
+| S11 | Pizarra | Tiza sobre pizarra con marco de madera; la dicha en tiza de color | `SubsTema estilo="s11"` |
+| S12 | Cartela de cómic | Caja con borde de tinta y sombra dura | `SubsTema estilo="s12"` |
+| S13 | Grito de cómic | Mayúsculas grandes con contorno grueso; la dicha crece y se tuerce | `SubsTema estilo="s13"` |
+| S14 | Globo de diálogo | Globo blanco con cola; las palabras se escriben dentro | `SubsTema estilo="s14"` |
+| S15 | Parpadeo | Cada palabra se enciende como un tubo que falla | `SubsTema estilo="s15"` |
+| S16 | Desclasificado | Las palabras empiezan tapadas con barra negra y se destapan | `SubsTema estilo="s16"` |
+| S17 | Eco de luz | La dicha con eco de dos colores | `SubsTema estilo="s17"` |
+| S18 | Aterrizaje | Cada palabra cae encendida y se enfría a blanco | `SubsTema estilo="s18"` |
 
 ## Verlos en movimiento
 `references/catalogo.tsx` arma un video de ~3 min con TODOS los efectos de este menú (más 25 piezas de motion graphics sobre cámara, que se piden por nombre) sobre la grabación de la persona,
