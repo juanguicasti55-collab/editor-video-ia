@@ -60,10 +60,11 @@ para la lista, T10 cámara a saltos en el remate, H3 en el gancho. Colores de tu
 ## Texturas y marco
 - `<TexturaTema tipo="lineas" | "puntos" | "polvo" | "pelicula" | "fotocopia" fuerza={0.4} />`: todo el video o un tramo
   (`from`, `to`). Los granos cambian a 12 cuadros por segundo con semilla: el render siempre sale igual.
-- `<MarcoHUD etiqueta="SISTEMA · DÍA 03" />`: esquinas en ángulo y una lectura con reloj en los bordes (y 230 a 1620,
-  fuera de la barra de Instagram). Solo en M1.
+- `<MarcoHUD etiqueta="SISTEMA · DÍA 03" />`: esquinas en ángulo (y 300 a 1620, fuera de la barra de Instagram) y la
+  lectura con reloj abajo, para no chocar con el título del gancho. Solo en M1.
 
 ## Probado
-Las 18 piezas S, las 5 texturas y el marco se renderizaron en un cuadro de prueba 1080×1920 (8-dic-2026) sin errores.
+Las 18 piezas S, las 5 texturas y el marco se renderizaron en un video de prueba 1080×1920 con las letras de cada tema
+(8-dic-2026), sin errores. El letrero del marco HUD se bajó porque chocaba con el título del gancho.
 Falta probarlas sobre una grabación real: en el primer video con un tema, mirar fotogramas del gancho, de un tramo con
 textura y del cierre antes de renderizar todo.

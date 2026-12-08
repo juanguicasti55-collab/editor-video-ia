@@ -406,8 +406,9 @@ export const TexturaTema: React.FC<{ tipo: TipoTextura; from?: number; to?: numb
 };
 
 /**
- * Marco HUD (tema futurista): esquinas en ángulo, una línea fina y una lectura chica en monoespaciada que cuenta el tiempo.
- * `etiqueta` arriba a la izquierda (ej. «SISTEMA · DÍA 03»). Nunca sobre la cara: todo va en los bordes del cuadro.
+ * Marco HUD (tema futurista): esquinas en ángulo y una lectura chica en monoespaciada que cuenta el tiempo.
+ * `etiqueta` abajo a la izquierda (ej. «SISTEMA · DÍA 03»), sobre las esquinas de abajo: arriba queda libre para el título
+ * del gancho. Nunca sobre la cara: todo va en los bordes del cuadro.
  */
 export const MarcoHUD: React.FC<{ from?: number; to?: number; etiqueta?: string; paleta?: "marca" | "tema" }> = ({ from = 0, to = 1e9, etiqueta = "REC", paleta = "marca" }) => {
   const t = useT();
@@ -419,15 +420,15 @@ export const MarcoHUD: React.FC<{ from?: number; to?: number; etiqueta?: string;
   const reloj = `${String(Math.floor(seg / 60)).padStart(2, "0")}:${String(Math.floor(seg % 60)).padStart(2, "0")}:${String(Math.floor((seg % 1) * 30)).padStart(2, "0")}`;
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
-      {esq({ left: 48, top: 230, borderLeftWidth: 4, borderTopWidth: 4 })}
-      {esq({ right: 48, top: 230, borderRightWidth: 4, borderTopWidth: 4 })}
+      {esq({ left: 48, top: 300, borderLeftWidth: 4, borderTopWidth: 4 })}
+      {esq({ right: 48, top: 300, borderRightWidth: 4, borderTopWidth: 4 })}
       {esq({ left: 48, bottom: 300, borderLeftWidth: 4, borderBottomWidth: 4 })}
       {esq({ right: 48, bottom: 300, borderRightWidth: 4, borderBottomWidth: 4 })}
-      <div style={{ position: "absolute", left: 70, top: 248, fontFamily: TYPE, fontWeight: 700, fontSize: 26, letterSpacing: "0.18em", color: col, opacity: q, textShadow: `0 0 10px ${col}` }}>
+      <div style={{ position: "absolute", left: 70, bottom: 318, fontFamily: TYPE, fontWeight: 700, fontSize: 26, letterSpacing: "0.18em", color: col, opacity: q, textShadow: `0 0 10px ${col}` }}>
         <span style={{ display: "inline-block", width: 14, height: 14, borderRadius: 7, background: Math.floor(t * 2) % 2 ? col : "transparent", marginRight: 12, boxShadow: `0 0 10px ${col}` }} />
         {etiqueta}
       </div>
-      <div style={{ position: "absolute", right: 70, top: 248, fontFamily: TYPE, fontWeight: 700, fontSize: 26, letterSpacing: "0.12em", color: col, opacity: q * 0.85 }}>{reloj}</div>
+      <div style={{ position: "absolute", right: 70, bottom: 318, fontFamily: TYPE, fontWeight: 700, fontSize: 26, letterSpacing: "0.12em", color: col, opacity: q * 0.85 }}>{reloj}</div>
     </AbsoluteFill>
   );
 };
